@@ -1,0 +1,20 @@
+package com.ibm.training.ems.job.repository;
+
+import com.ibm.training.ems.job.model.Job;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+/**
+ * Data access layer for Job — owned by the Repository Engineer on Team Job.
+ *
+ * Spring Data JPA implements this interface for you at runtime — no method
+ * bodies needed for standard CRUD (save, findById, findAll, deleteById, etc.).
+ *
+ * TODO (Lab): Add a finder method `List<Job> findByDepartmentId(Long departmentId);`
+ */
+@Repository
+public interface JobRepository extends JpaRepository<Job, Long> {
+
+    // Add your custom finder method here.
+
+}
