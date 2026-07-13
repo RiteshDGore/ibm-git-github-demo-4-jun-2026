@@ -19,7 +19,7 @@ import org.springframework.stereotype.Repository;
  */
 @Repository
 public interface ProjectRepository extends JpaRepository<Project, Long> {
-
     // Add your custom finder method here.
+    // Added find by department id method in repository
     List<Project> findByDepartmentId(Long departmentId);
 }
