@@ -14,6 +14,7 @@ import java.util.Optional;
  * TODO (Lab): Add a method `long getTotalDepartments()` that returns
  * repository.count().
  */
+
 @Service
 public class DepartmentService {
 
